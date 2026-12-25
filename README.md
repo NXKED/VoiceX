@@ -2,23 +2,17 @@
 
 # VoiceX
 
-A volume popup with style for Windows 10 and 11. It works with **Voicemeeter**, whose volume the normal Windows popup does not show, and with the **normal Windows volume**.
+A volume popup with style for Windows 10 and 11. Intended to work with Voicemeeter. But works for plain Windows as well.
 
 <p align="center"><img src="docs/notch-2.gif" width="500" alt="Notch 2 pops up, follows the volume and shrinks away again"></p>
 
-| | |
-|---|---|
-| ![Cyberpunk + pixel art](docs/cyberpunk-city.gif) | ![Farm seasons](docs/farm-seasons.gif) |
-| ![Neon highway](docs/neon-highway.gif) | ![Neon](docs/neon.gif) |
-
 ## Features
 
-- 12 designs, from a plain Windows 11 look to pixel art, cyberpunk, notch and farm
+- 12 designs, from a plain Windows 11 look to pixel art, cyberpunk, notch and pixelfarm
 - **Simplistic** mode: every design as one slim bar
 - Volume as decibels, percent or steps, or [no number at all](#just-the-bar)
 - Live taskbar icon in four styles
 - Colors, size, position, opacity and duration can be changed, with a live preview
-- One small file, nothing to install
 
 ## Just the bar
 
@@ -42,7 +36,6 @@ The icon next to the clock always shows the current volume. Pick a style in the 
 
 1. Download `VoiceX.exe` from the **Releases** section of this page and put it in a folder where it can stay.
 2. Start it. Windows may show "Windows protected your PC", because the file is not signed. Click **More info**, then **Run anyway**. If you prefer, [build it yourself](#build-it-yourself).
-3. Windows 11 hides new taskbar icons behind the **^** arrow. Drag the VoiceX icon out to keep it visible.
 
 Click the icon to show the popup, double-click it for the settings, right-click it for the menu.
 
@@ -81,4 +74,4 @@ Download the source and double-click `build.cmd`. It uses the C# compiler that i
 
 ---
 
-VoiceX is an independent project. It is not affiliated with or endorsed by VB-Audio (Voicemeeter) or Microsoft.
+VoiceX is an independent project.
